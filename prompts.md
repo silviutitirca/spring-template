@@ -19,3 +19,13 @@
    greeting property set to not found.
 4. Create a unit test for the Greeting Service using Mockito Mocks. Test where a list is returned from the repository
    with entities, and a test case for when an empty list is returned.
+
+# Lesson: Create a RESTful Controller with Spring MVC
+1. In the directory `spring-template` create a new package called `controller`. Create a new class
+   called GreetingController. Annotate the class with the Spring annotation @RestController. Add a private final property
+   for the GreetingService and provide a constructor, do not annotate the constructor, Spring will automatically
+   perform dependency injection using the constructor. Create a method called getGreeting to return the GreetingDto
+   provided by the getGreeting method of the greetingService. Annotate the method for a HTTP GET operation on the
+   path `api/v1/greeting`.
+2. Create a test for the controller using Spring MockMVC and Mockito Mocks to verify the HTTP GET operation is working
+   properly. Just use Mockito, do not use the Spring context for the test.
